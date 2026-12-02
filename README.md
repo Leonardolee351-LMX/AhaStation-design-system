@@ -74,3 +74,25 @@ assets/                    站点标记
 - 正文与次级文字在画布和卡片上达到至少 4.5:1。参考板中的 `#64748B` 仅作装饰中灰，正文次级色使用更深的 `--aha-muted`。
 - 图标是描边 SVG，不使用表情符号。
 - `html` 与 `body` 使用 `overflow-x: clip`。动效尊重 `prefers-reduced-motion`，且不使用 `transition: all`，也不动画 width / height / top / left。
+
+## IP 形象 Playground 存档（2026-12-02）
+
+本仓库同时保存了一份自包含的 **拼图仔 IP Playground** 快照。它基于规则驱动的方式编排 IP 形象与场景，与上方的静态组件库站点互为兄弟目录，**并未合并进设计系统站点**。
+
+- 可下载的原始归档：`archives/AhaStation-ip-playground-2026-12-02.zip`
+- 可浏览的源码：`ip-playground/`
+
+### 如何运行
+
+进入 `ip-playground/` 目录：
+
+- **Windows**：双击 `start-windows.cmd`
+- **macOS**：双击 `start-macos.command`（若被 Gatekeeper 阻止，先执行 `chmod +x start-macos.command`）
+
+需要 Node.js 18 或以上。启动脚本仅在 `node_modules` 缺失时自动安装依赖，随后启动 Vite 开发服务器：
+
+```
+http://localhost:9002/?board=main
+```
+
+请使用 **9002 端口**，不要占用 9000 或 9001。上方的静态设计系统站点仍按前文说明在 **5174 端口** 打开。
